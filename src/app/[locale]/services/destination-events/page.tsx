@@ -7,7 +7,7 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import ServiceLeadForm from "@/components/ServiceLeadForm";
 import Image from "next/image";
 import Link from "next/link";
-import { Map, Tent, Anchor, Mountain, Compass, Trees, ChevronRight, Phone, CheckCircle2 } from "lucide-react";
+import { Mail, Map, Tent, Anchor, Mountain, Compass, Trees, ChevronRight, Phone, CheckCircle2 } from "lucide-react";
 import type { Metadata } from "next";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -270,7 +270,7 @@ const cAr = {
     "تصاريح المواقع التراثية في العلا ونيوم والبنية التحتية الميدانية",
     "إنتاج مخصّص في مواقع الصحراء والساحل النائية",
   ],
-  formWhatsapp: "أو راسلنا عبر واتساب",
+  formWhatsapp: "أو راسلنا بالبريد الإلكتروني",
   formPropEyebrow: "استفسار وجهة",
   formPropHeading: "خطّط لفعالية وجهتك",
   formPropSub: "سيردّ فريق الوجهات خلال ساعتين بمفهوم وخطة لوجستية.",
@@ -333,10 +333,10 @@ export default async function DestinationEventsPage() {
               {isAr ? cAr.ctaExplore : "Explore Destinations"}
             </Link>
             <a
-              href="https://wa.me/966539388072" target="_blank" rel="noopener noreferrer"
+              href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry"
               className="inline-flex items-center justify-center gap-2 px-9 py-4 border border-neutral-300 text-ink-900 font-semibold uppercase tracking-widest hover:border-gold-500 hover:text-gold-700 transition-all text-[13px] rounded-xl w-full sm:w-auto"
             >
-              <Phone size={15} /> {isAr ? cAr.ctaSiteVisit : "Plan a Site Visit"}
+              <Mail size={15} /> {isAr ? cAr.ctaSiteVisit : "Plan a Site Visit"}
             </a>
           </div>
         </div>
@@ -573,12 +573,10 @@ export default async function DestinationEventsPage() {
                   ))}
                 </ul>
                 <a
-                  href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20plan%20a%20destination%20event%20in%20Saudi%20Arabia."
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20plan%20a%20destination%20event%20in%20Saudi%20Arabia."
                   className="inline-flex items-center gap-2 text-white/90 text-sm font-semibold border-b border-white/30 pb-1 hover:border-gold-400 hover:text-gold-400 transition-colors"
                 >
-                  <Phone size={15} /> {isAr ? cAr.formWhatsapp : "Or message us on WhatsApp"}
+                  <Mail size={15} /> {isAr ? cAr.formWhatsapp : "Or email us"}
                 </a>
               </div>
               <ServiceLeadForm

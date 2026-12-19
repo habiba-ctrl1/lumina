@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useLocale } from "next-intl";
-import { MessageCircle, ArrowRight } from "lucide-react";
+import { Mail, MessageCircle, ArrowRight } from "lucide-react";
 
 /**
  * Mobile-only sticky bottom bar with a high-intent "Free Quote" CTA + WhatsApp.
@@ -15,7 +15,7 @@ export default function StickyLeadBar() {
   const waText = isAr
     ? "مرحبًا! أرغب في الحصول على عرض سعر مجاني لفعاليتي."
     : "Hi! I'd like a free quote for my event.";
-  const waHref = `https://wa.me/966539388072?text=${encodeURIComponent(waText)}`;
+  const waHref = `mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=${encodeURIComponent(waText)}`;
 
   return (
     <div
@@ -33,12 +33,10 @@ export default function StickyLeadBar() {
         </Link>
         <a
           href={waHref}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={isAr ? "تواصل عبر واتساب" : "Chat on WhatsApp"}
-          className="inline-flex items-center justify-center rounded-xl bg-[#25D366] px-4 text-white shadow-[0_4px_14px_rgba(37,211,102,0.35)] active:scale-[0.98] transition-transform"
+          aria-label={isAr ? "تواصل عبر البريد" : "Email us"}
+          className="inline-flex items-center justify-center rounded-xl bg-[var(--primary)] px-4 text-white shadow-[0_4px_14px_rgba(13,107,78,0.35)] active:scale-[0.98] transition-transform"
         >
-          <MessageCircle size={22} />
+          <Mail size={22} />
         </a>
       </div>
     </div>

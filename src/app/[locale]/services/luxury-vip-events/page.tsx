@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import ServiceLeadForm from "@/components/ServiceLeadForm";
 import Link from "next/link";
-import { Star, Crown, Gem, MapPin, Music, Shield, ChevronRight, CheckCircle2, Phone } from "lucide-react";
+import { Mail, Star, Crown, Gem, MapPin, Music, Shield, ChevronRight, CheckCircle2, Phone } from "lucide-react";
 import type { Metadata } from "next";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -62,7 +62,6 @@ const jsonLd = {
         "name": "Saudi Event Management",
         "image": "https://www.saudieventmanagement.com/services/gallery_charity_gala.webp",
         "address": { "@type": "PostalAddress", "addressLocality": "Riyadh", "addressCountry": "SA" },
-        "telephone": "+966539388072",
       },
       "areaServed": ["Riyadh", "Jeddah", "AlUla", "Red Sea", "NEOM", "Saudi Arabia"],
       "serviceType": "Luxury Event Management",
@@ -236,7 +235,7 @@ const challengesAr = [
 
 const cAr = {
   ctaConsult: "اطلب استشارة خاصة",
-  ctaWhatsapp: "واتساب متحفّظ",
+  ctaWhatsapp: "بريد إلكتروني خاص",
   servEyebrow: "قسم كبار الشخصيات",
   servH2a: "نصمّم تجارب",
   servH2b: "حصرية لكبار الشخصيات",
@@ -335,12 +334,10 @@ export default async function LuxuryVIPEventsPage() {
               {isAr ? cAr.ctaConsult : "Request Private Consultation"}
             </Link>
             <a
-              href="https://wa.me/966539388072?text=Hi%2C%20I%27d%20like%20a%20private%20VIP%20event%20consultation."
-              target="_blank"
-              rel="noopener noreferrer"
+              href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%2C%20I%27d%20like%20a%20private%20VIP%20event%20consultation."
               className="inline-flex items-center justify-center gap-2 px-9 py-4 border border-neutral-200 text-neutral-700 font-semibold uppercase tracking-widest hover:border-gold-700 hover:text-gold-700 transition-all text-[13px] rounded-xl w-full sm:w-auto"
             >
-              <Phone size={15} /> {isAr ? cAr.ctaWhatsapp : "Discreet WhatsApp"}
+              <Mail size={15} /> {isAr ? cAr.ctaWhatsapp : "Discreet Email"}
             </a>
           </div>
         </div>

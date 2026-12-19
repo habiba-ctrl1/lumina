@@ -8,7 +8,7 @@ import ServiceLeadForm from "@/components/ServiceLeadForm";
 import Image from "next/image";
 import Link from "next/link";
 import {
-  Car, Compass, Mountain, Heart, Route, PlaneTakeoff,
+  Mail, Car, Compass, Mountain, Heart, Route, PlaneTakeoff,
   ShieldCheck, ChevronRight, Phone, CheckCircle2, MessageSquare, BadgeCheck,
 } from "lucide-react";
 import type { Metadata } from "next";
@@ -235,11 +235,10 @@ export default async function TravelHubPage() {
               {isAr ? "خطّط رحلتي" : "Plan My Trip"}
             </Link>
             <a
-              href="https://wa.me/966539388072?text=Hi%20SEM%20Travel!%20I%27d%20like%20to%20plan%20a%20private%20trip%20in%20Saudi%20Arabia."
-              target="_blank" rel="noopener noreferrer"
+              href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20SEM%20Travel!%20I%27d%20like%20to%20plan%20a%20private%20trip%20in%20Saudi%20Arabia."
               className="inline-flex items-center justify-center gap-2 px-9 py-4 border border-neutral-300 text-ink-900 font-semibold uppercase tracking-widest hover:border-gold-500 hover:text-gold-700 transition-all text-[13px] rounded-xl w-full sm:w-auto"
             >
-              <Phone size={15} /> {isAr ? "تحدّث إلينا عبر واتساب" : "Talk to Us on WhatsApp"}
+              <Mail size={15} /> {isAr ? "راسلنا بالبريد الإلكتروني" : "Email Us"}
             </a>
           </div>
         </div>
@@ -439,11 +438,10 @@ export default async function TravelHubPage() {
                   ))}
                 </ul>
                 <a
-                  href="https://wa.me/966539388072?text=Hi%20SEM%20Travel!%20I%27d%20like%20to%20plan%20a%20private%20trip%20in%20Saudi%20Arabia."
-                  target="_blank" rel="noopener noreferrer"
+                  href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20SEM%20Travel!%20I%27d%20like%20to%20plan%20a%20private%20trip%20in%20Saudi%20Arabia."
                   className="inline-flex items-center gap-2 text-white/90 text-sm font-semibold border-b border-white/30 pb-1 hover:border-gold-400 hover:text-gold-400 transition-colors"
                 >
-                  <Phone size={15} /> {isAr ? "أو راسلنا عبر واتساب" : "Or message us on WhatsApp"}
+                  <Mail size={15} /> {isAr ? "أو راسلنا بالبريد الإلكتروني" : "Or email us"}
                 </a>
               </div>
               <ServiceLeadForm

@@ -132,7 +132,6 @@ const jsonLd = {
           },
         ],
       },
-      "telephone": "+966539388072",
       "knowsAbout": [
         "Hilton Makkah Convention Hotel",
         "Fairmont Makkah Clock Royal Tower",

@@ -53,7 +53,6 @@ const jsonLd = {
         name: "Saudi Event Management",
         image: "https://saudieventmanagement.com/services/wedding_stage_backdrop_decor.webp",
         url: "https://saudieventmanagement.com",
-        telephone: "+966539388072",
         address: {
           "@type": "PostalAddress",
           addressLocality: "Riyadh",

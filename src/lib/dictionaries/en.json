@@ -227,7 +227,7 @@
     "subtitle": "Absolute perfection for your grandest visions.",
     "requestConsultation": "Request a Consultation",
     "consultationDesc": "Tell us about your vision and we'll craft a bespoke proposal tailored to your needs.",
-    "chatWhatsApp": "Chat on WhatsApp",
+    "chatWhatsApp": "Email us",
     "submitInquiry": "Submit Inquiry",
     "reasons": [
       {
@@ -337,8 +337,8 @@
     "subtitle": "Whether you're planning a high-profile corporate summit or an exclusive private gala, our expert team is ready to turn your vision into reality.",
     "headquarters": "Based In",
     "headquartersAddress": "Riyadh, Saudi Arabia\nServing events across the Kingdom",
-    "directLine": "WhatsApp",
-    "hours": "WhatsApp only — we reply within the hour",
+    "directLine": "Email",
+    "hours": "We reply by email",
     "emailInquiries": "Email Inquiries",
     "formTitle": "Request a Proposal",
     "fullName": "Full Name *",
@@ -426,8 +426,8 @@
       "logistics": "Services & Logistics"
     },
     "stillHaveQuestions": "Still have questions?",
-    "conciergeDesc": "Our priority concierge team is available 24/7 via WhatsApp for immediate white-glove assistance.",
-    "messageWhatsApp": "Message us on WhatsApp",
+    "conciergeDesc": "Our priority concierge team is available by email for white-glove assistance.",
+    "messageWhatsApp": "Email us",
     "items": [
       {
         "category": "general",
@@ -462,7 +462,7 @@
       {
         "category": "pricing",
         "question": "How do I get a quote?",
-        "answer": "Submit your inquiry through our 'Book Now' form or contact us via WhatsApp. We typically provide a detailed initial proposal within 24 hours."
+        "answer": "Submit your inquiry through our 'Book Now' form or email us. We typically provide a detailed initial proposal within 24 hours."
       },
       {
         "category": "pricing",

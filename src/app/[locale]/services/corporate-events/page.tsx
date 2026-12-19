@@ -6,7 +6,7 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import ServiceLeadForm from "@/components/ServiceLeadForm";
 import Link from "next/link";
 import {
-  Building2,
+  Mail, Building2,
   Users,
   Target,
   Briefcase,
@@ -56,7 +56,6 @@ const jsonLd = {
         name: "Saudi Event Management",
         image: "https://saudieventmanagement.com/services/diriyah_event_venues.webp",
         url: "https://saudieventmanagement.com",
-        telephone: "+966539388072",
         address: {
           "@type": "PostalAddress",
           addressLocality: "Riyadh",
@@ -500,7 +499,7 @@ const cAr = {
     "إدارة كاملة لتصاريح هيئة الترفيه والامتثال عبر شركاء موثوقين",
     "تسعير شفّاف ومفصّل — دون رسوم خفية",
   ],
-  formWhatsapp: "أو راسلنا عبر واتساب",
+  formWhatsapp: "أو راسلنا بالبريد الإلكتروني",
   faqLabel: "الأسئلة الشائعة",
   faqH2a: "أسئلة فعاليات الشركات",
   faqH2b: "في السعودية",
@@ -562,10 +561,10 @@ export default async function CorporateEventsPage() {
               {isAr ? cAr.ctaProposal : "Request a Corporate Proposal"}
             </Link>
             <a
-              href="https://wa.me/966539388072" target="_blank" rel="noopener noreferrer"
+              href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry"
               className="inline-flex items-center justify-center gap-2 px-9 py-4 border border-neutral-200 text-neutral-700 font-semibold uppercase tracking-widest hover:border-[var(--primary)] hover:text-[var(--primary)] transition-all text-[13px] rounded-xl w-full sm:w-auto"
             >
-              <Phone size={15} /> {isAr ? cAr.ctaSpeak : "Speak to Our Team"}
+              <Mail size={15} /> {isAr ? cAr.ctaSpeak : "Speak to Our Team"}
             </a>
           </div>
         </div>
@@ -894,12 +893,10 @@ export default async function CorporateEventsPage() {
                 </ul>
                 <div className="flex flex-wrap items-center gap-4 pt-2">
                   <a
-                    href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20discuss%20a%20corporate%20event."
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20discuss%20a%20corporate%20event."
                     className="inline-flex items-center gap-2 text-white/90 text-sm font-semibold border-b border-white/30 pb-1 hover:border-[#C5A880] hover:text-[#C5A880] transition-colors"
                   >
-                    <Phone size={15} /> {isAr ? cAr.formWhatsapp : "Or message us on WhatsApp"}
+                    <Mail size={15} /> {isAr ? cAr.formWhatsapp : "Or email us"}
                   </a>
                 </div>
               </div>

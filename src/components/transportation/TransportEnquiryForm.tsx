@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { AlertCircle, ArrowLeft, ArrowRight, CheckCircle2, Loader2, MessageCircle } from "lucide-react";
+import { Mail, AlertCircle, ArrowLeft, ArrowRight, CheckCircle2, Loader2 } from "lucide-react";
 import { COUNTRIES, SERVICE_CATEGORIES, buildTransportWhatsAppUrl, type ServiceCategoryKey } from "@/lib/transportation/config";
 import {
   BOOKING_PURPOSES, BUDGET_OPTIONS, JOURNEY_TYPES, STEP_FIELDS, VEHICLE_CHOICES,
@@ -132,7 +132,7 @@ export default function TransportEnquiryForm({ formId, initial, heading = "Tell 
       if (res.ok && json.ok) {
         // Silent anti-spam path: nothing was stored, so never claim a reference.
         setStatus("error");
-        setServerMsg("We couldn't confirm your enquiry. Please try again, or message us on WhatsApp.");
+        setServerMsg("We couldn't confirm your enquiry. Please try again, or email us.");
         return;
       }
       if (res.status === 400 && json.fields) {
@@ -145,10 +145,10 @@ export default function TransportEnquiryForm({ formId, initial, heading = "Tell 
         return;
       }
       setStatus("error");
-      setServerMsg(json.error || "We couldn't save your enquiry. Please try again, or message us on WhatsApp.");
+      setServerMsg(json.error || "We couldn't save your enquiry. Please try again, or email us.");
     } catch {
       setStatus("error");
-      setServerMsg("Connection problem. Your details are still here — please try again, or message us on WhatsApp.");
+      setServerMsg("Connection problem. Your details are still here — please try again, or email us.");
     }
   };
 
@@ -172,12 +172,9 @@ export default function TransportEnquiryForm({ formId, initial, heading = "Tell 
         </p>
         <a
           href={wa}
-          target="_blank"
-          rel="noopener noreferrer"
-          onClick={() => trackTransportEvent("transport_whatsapp_click", { service_category: data.serviceCategory, placement: "form_success" })}
           className="mt-6 inline-flex items-center gap-2 rounded-md border border-[#1c2430]/25 px-5 py-3 text-sm font-medium hover:bg-[#1c2430]/5"
         >
-          <MessageCircle size={16} aria-hidden /> Continue on WhatsApp with your reference
+          <Mail size={16} aria-hidden /> Email us with your reference
         </a>
       </div>
     );
@@ -366,10 +363,6 @@ export default function TransportEnquiryForm({ formId, initial, heading = "Tell 
                 {BOOKING_PURPOSES.map((p) => <option key={p.value} value={p.value}>{p.label}</option>)}
               </select>
             </Field>
-            <label className="flex items-center gap-2 self-end pb-2 text-sm">
-              <input type="checkbox" checked={data.whatsappPreferred} onChange={(ev) => set("whatsappPreferred", ev.target.checked)} className="h-4 w-4 accent-[#c5a059]" />
-              Contact me on WhatsApp
-            </label>
           </div>
         )}
 

@@ -143,7 +143,6 @@ const jsonLd = {
           },
         ],
       },
-      "telephone": "+966539388072",
       "knowsAbout": [
         "Dammam Convention & Exhibition Center (DCEC)",
         "Sheraton Dammam Hotel & Convention Centre",

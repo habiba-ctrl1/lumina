@@ -102,7 +102,7 @@ export const galaDinnersAwards: ServiceCategory = {
     process: {
       heading: "How gala and awards coordination works",
       items: [
-        { title: "Share your brief", desc: "Date, city, guest count, number of awards and the feel you want, by form or WhatsApp." },
+        { title: "Share your brief", desc: "Date, city, guest count, number of awards and the feel you want, by form or email." },
         { title: "We qualify the details", desc: "Programme length, VIPs, accessibility, branding and what is already booked." },
         { title: "Partner matching", desc: "Venue, production, catering and trophy partners with availability for your date." },
         { title: "One proposal", desc: "Concept, draft run-of-show, layout and itemised quotation in one SEM proposal." },

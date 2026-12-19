@@ -129,13 +129,11 @@ export default function FilterablePortfolio() {
               : "Tell us about your event and we'll match you with the right vetted vendors."}
           </p>
           <a
-            href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20discuss%20my%20event."
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-[14px] font-semibold text-white bg-[#25D366] hover:bg-[#1fb855] transition-colors"
-            style={{ boxShadow: "0 4px 14px rgba(37,211,102,0.35)" }}
+            href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20discuss%20my%20event."
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-[14px] font-semibold text-white bg-[var(--primary)] hover:bg-[#1fb855] transition-colors"
+            style={{ boxShadow: "0 4px 14px rgba(13,107,78,0.35)" }}
           >
-            {isAr ? "تواصل عبر واتساب" : "WhatsApp Us"}
+            {isAr ? "تواصل عبر البريد" : "Email Us"}
           </a>
         </motion.div>
 

@@ -100,7 +100,7 @@ export const eventCatering: ServiceCategory = {
     process: {
       heading: "How event catering coordination works",
       items: [
-        { title: "Share your brief", desc: "Event type, date, venue, guest count and preferred format — by form or WhatsApp." },
+        { title: "Share your brief", desc: "Event type, date, venue, guest count and preferred format — by form or email." },
         { title: "We qualify the details", desc: "Service duration, venue kitchen access, staffing and dietary needs." },
         { title: "Partner matching", desc: "Suitable Riyadh-based caterers with availability for your date." },
         { title: "Options & quotation", desc: "Menu and service options in one SEM quotation." },

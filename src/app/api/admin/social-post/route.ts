@@ -4,7 +4,7 @@ import { publishToSocial } from '@/lib/social-post';
 import { blogPosts } from '@/lib/blog-data';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://saudieventmanagement.com';
-const WHATSAPP = '+966 53 938 8072';
+const CONTACT_EMAIL = 'infosaudieventmanagement@gmail.com';
 
 // ── Realistic imagery ────────────────────────────────────────────────────────
 // Real event/people photos already published under /services on the live site
@@ -78,7 +78,7 @@ ${post.excerpt}
 
 📖 Read the full guide 👉 ${domain}/blog/${post.slug}
 
-📲 WhatsApp for a private consultation: ${WHATSAPP}
+📧 Email us for a private consultation: ${CONTACT_EMAIL}
 
 ${tags}`;
 }

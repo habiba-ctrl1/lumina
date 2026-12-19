@@ -138,7 +138,6 @@ const jsonLd = {
           },
         ],
       },
-      "telephone": "+966539388072",
       "knowsAbout": [
         "Riyadh International Convention & Exhibition Center (RICEC)",
         "King Abdulaziz International Conference Center (KAICC)",

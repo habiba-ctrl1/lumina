@@ -170,12 +170,8 @@ export default function Footer() {
                 <span className="text-[14px] text-neutral-500 font-medium">{t("contactAddress")}</span>
               </li>
               <li className="flex items-center gap-3">
-                <MessageCircle size={16} className="text-[var(--primary)] shrink-0" />
-                <a href="https://wa.me/966539388072" target="_blank" rel="noopener noreferrer" className="text-[14px] text-neutral-500 font-medium hover:text-[var(--primary)] transition-colors">+966 539 388 072</a>
-              </li>
-              <li className="flex items-center gap-3">
                 <Mail size={16} className="text-[var(--primary)] shrink-0" />
-                <span className="text-[14px] text-neutral-500 font-medium">infosaudieventmanagement@gmail.com</span>
+                <a href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry" className="text-[14px] text-neutral-500 font-medium hover:text-[var(--primary)] transition-colors break-all">infosaudieventmanagement@gmail.com</a>
               </li>
             </ul>
           </div>

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, ChevronRight, MessageCircle, ShieldCheck, Sofa, UserCheck } from "lucide-react";
+import { Mail, ArrowRight, ChevronRight, MessageCircle, ShieldCheck, Sofa, UserCheck } from "lucide-react";
 import ServiceExplorer from "./ServiceExplorer";
 import RequirementBuilder from "@/components/services/RequirementBuilder";
 import { EVENT_BUILD_STEPS, HUB_GROUPS, RIYADH_HUB_SERVICES, type HubService } from "@/lib/service-categories";
@@ -12,7 +12,7 @@ import { EVENT_BUILD_STEPS, HUB_GROUPS, RIYADH_HUB_SERVICES, type HubService } f
  * content, kept intact.
  */
 
-const WA = "https://wa.me/966539388072?text=" + encodeURIComponent("Hi SEM, I have an event in Riyadh and need service options.");
+const WA = "mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=" + encodeURIComponent("Hi SEM, I have an event in Riyadh and need service options.");
 const CONTAINER = "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8";
 const ARROW = "transition-transform duration-300 group-hover:translate-x-1";
 
@@ -105,8 +105,8 @@ export default function RiyadhHubTop({ isAr, prefix }: { isAr: boolean; prefix: 
             <Link href={`${prefix}/contact`} className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-xl bg-[var(--primary)] text-white hover:text-white hover:bg-[var(--primary-dark)] font-semibold text-[14px] shadow-[0_6px_20px_rgba(13,107,78,0.35)] transition-colors w-full sm:w-auto">
               {isAr ? "اطلب عرض سعر" : "Request a Quote"} <ArrowRight size={16} className="rtl:rotate-180" />
             </Link>
-            <a href={WA} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-xl border border-white/30 bg-white/10 backdrop-blur text-white hover:text-white hover:bg-white/20 font-semibold text-[14px] transition-colors w-full sm:w-auto">
-              <MessageCircle size={16} /> {isAr ? "راسلنا واتساب" : "WhatsApp SEM"}
+            <a href={WA} className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-xl border border-white/30 bg-white/10 backdrop-blur text-white hover:text-white hover:bg-white/20 font-semibold text-[14px] transition-colors w-full sm:w-auto">
+              <Mail size={16} /> {isAr ? "راسلنا بالبريد" : "Email SEM"}
             </a>
           </div>
           <p className="mt-5 flex items-center gap-2 text-[13px] text-white/65">
@@ -161,7 +161,7 @@ export default function RiyadhHubTop({ isAr, prefix }: { isAr: boolean; prefix: 
                   </li>
                 </ul>
               </div>
-              <a href={WA} target="_blank" rel="noopener noreferrer" className="group mt-5 inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-[var(--primary)]">
+              <a href={WA} className="group mt-5 inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-[var(--primary)]">
                 Ask about availability <ArrowRight size={14} className={ARROW} />
               </a>
             </div>
@@ -232,8 +232,8 @@ export default function RiyadhHubTop({ isAr, prefix }: { isAr: boolean; prefix: 
             <Link href={`${prefix}/contact`} className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-xl bg-[var(--primary)] text-white hover:text-white hover:bg-[var(--primary-dark)] font-semibold text-[14px] transition-colors">
               Discuss Your Requirements
             </Link>
-            <a href={WA} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-xl border border-white/25 text-white hover:text-white hover:bg-white/10 font-semibold text-[14px] transition-colors">
-              <MessageCircle size={16} /> WhatsApp SEM
+            <a href={WA} className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-xl border border-white/25 text-white hover:text-white hover:bg-white/10 font-semibold text-[14px] transition-colors">
+              <Mail size={16} /> Email SEM
             </a>
           </div>
         </div>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { hreflangAlternates } from "@/lib/seo";
 import Image from "next/image";
-import { MapPin, Mail, Phone, Clock, MessageCircle, Sparkles } from "lucide-react";
+import { MapPin, Mail, Phone, Clock, Sparkles } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import InternalPageHero from "@/components/InternalPageHero";
 import Footer from "@/components/Footer";
@@ -62,7 +62,6 @@ export default async function ContactPage({ params }: PageProps) {
     "@id": "https://saudieventmanagement.com/#organization",
     "name": "Saudi Event Management",
     "image": "/hero_bg.webp",
-    "telephone": "+966539388072",
     "email": "infosaudieventmanagement@gmail.com",
     "url": "https://saudieventmanagement.com",
     "address": {
@@ -73,7 +72,6 @@ export default async function ContactPage({ params }: PageProps) {
     },
     "contactPoint": {
       "@type": "ContactPoint",
-      "telephone": "+966539388072",
       "contactType": "customer service",
       "areaServed": "SA",
       "availableLanguage": ["Arabic", "English"],
@@ -87,14 +85,13 @@ export default async function ContactPage({ params }: PageProps) {
     heroSubtitle: isAr
       ? "تواصل مع كبار مخططينا ومنسقينا لتجسيد رؤيتك الاستثنائية إلى واقع ملموس يعبر عن الفخامة والتميز."
       : "Connect with our principal planners and curators to bring your extraordinary event vision to life in absolute elegance.",
-    whatsappTitle: isAr ? "استجابة فورية" : "Instant Response",
-    whatsappSub: isAr ? "الكونسيرج عبر الواتساب" : "WhatsApp Concierge",
-    whatsappDesc: isAr
-      ? "تواصل مباشرة مع مديري التخطيط للحصول على خدمة كبار الشخصيات الراقية والمباشرة."
-      : "Connect directly with our planning directors for an immediate white-glove event booking experience.",
+    writeTitle: isAr ? "راسلنا" : "Write To Us",
+    writeSub: isAr ? "استفسارات البريد الإلكتروني" : "Email Enquiries",
+    writeDesc: isAr
+      ? "أرسل لنا تاريخ الفعالية ومكانها وعدد الضيوف وسيرد عليك فريقنا بالبريد الإلكتروني."
+      : "Send us your event date, venue and guest count, and our planning team will reply by email.",
     directTitle: isAr ? "اتصال مباشر" : "Direct Contact",
     emailLabel: isAr ? "بريدنا الإلكتروني" : "Email Us",
-    callLabel: isAr ? "واتساب" : "WhatsApp",
     hoursLabel: isAr ? "ساعات العمل" : "Operating Hours",
     hoursValue: isAr
       ? "يومياً: 9:00 صباحاً - 10:00 مساءً (بتوقيت المملكة العربية السعودية)"
@@ -137,24 +134,22 @@ export default async function ContactPage({ params }: PageProps) {
           {/* Left Column: Contact Suite */}
           <div className="lg:col-span-5 space-y-8">
             
-            {/* WhatsApp Concierge Badge */}
-            <div className="bg-white border border-neutral-200/80 rounded-2xl p-8 hover:border-[#25D366] transition-all duration-300 shadow-[0_1px_3px_rgba(0,0,0,0.02)] hover:shadow-[0_8px_24px_-4px_rgba(37,211,102,0.15)] group">
-              <span className="text-[12px] font-semibold text-[#25D366] tracking-wider block mb-2">{content.whatsappTitle}</span>
+            {/* Email enquiry card */}
+            <div className="bg-white border border-neutral-200/80 rounded-2xl p-8 hover:border-[var(--primary)] transition-all duration-300 shadow-[0_1px_3px_rgba(0,0,0,0.02)] hover:shadow-[0_8px_24px_-4px_rgba(13,107,78,0.15)] group">
+              <span className="text-[12px] font-semibold text-[var(--primary)] tracking-wider block mb-2">{content.writeTitle}</span>
               <h3 className="font-semibold text-neutral-900 text-xl mb-3" style={{ letterSpacing: "-0.01em" }}>
-                {content.whatsappSub}
+                {content.writeSub}
               </h3>
               <p className="text-neutral-500 text-[14px] leading-relaxed mb-8">
-                {content.whatsappDesc}
+                {content.writeDesc}
               </p>
               <a
-                href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%20am%20interested%20in%20your%20services."
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-between bg-[#25D366] hover:bg-[#20ba59] text-white px-6 py-4 rounded-xl shadow-[0_2px_8px_rgba(37,211,102,0.2)] transition-all text-[14px] font-medium"
+                href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%20am%20interested%20in%20your%20services."
+                className="flex items-center justify-between bg-[var(--primary)] hover:opacity-90 text-white px-6 py-4 rounded-xl shadow-[0_2px_8px_rgba(13,107,78,0.2)] transition-all text-[14px] font-medium"
               >
                 <div className="flex items-center gap-2">
-                  <MessageCircle size={18} />
-                  <span>Start Live Chat</span>
+                  <Mail size={18} />
+                  <span>{isAr ? "راسلنا بالبريد" : "Email Us"}</span>
                 </div>
                 <span>→</span>
               </a>
@@ -177,19 +172,6 @@ export default async function ContactPage({ params }: PageProps) {
                     <span className="block text-[12px] text-neutral-500 font-medium mb-1">{content.emailLabel}</span>
                     <a href="mailto:infosaudieventmanagement@gmail.com" className="text-neutral-900 text-[14px] hover:text-[var(--primary)] transition-colors font-semibold">
                       infosaudieventmanagement@gmail.com
-                    </a>
-                  </div>
-                </div>
-
-                {/* WhatsApp */}
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-neutral-50 border border-neutral-100 rounded-xl flex items-center justify-center shrink-0 text-[var(--primary)]">
-                    <MessageCircle size={18} />
-                  </div>
-                  <div>
-                    <span className="block text-[12px] text-neutral-500 font-medium mb-1">{content.callLabel}</span>
-                    <a href="https://wa.me/966539388072" target="_blank" rel="noopener noreferrer" className="text-neutral-900 text-[14px] hover:text-[var(--primary)] transition-colors font-semibold">
-                      +966 539 388 072
                     </a>
                   </div>
                 </div>

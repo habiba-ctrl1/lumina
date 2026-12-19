@@ -227,7 +227,7 @@ export function buildQuotationHtml(d: QuotationData, logoSrc: string = "/main-lo
       <img class="logo" alt="Saudi Event Management" src="${esc(logoSrc)}">
       <div class="qmark">
         <h1>QUOTATION</h1>
-        <div class="sub">saudieventmanagement.com<br>WhatsApp: +966 539 388 072<br>info@saudieventmanagement.com<br>Private &amp; Confidential</div>
+        <div class="sub">saudieventmanagement.com<br>infosaudieventmanagement@gmail.com<br>Private &amp; Confidential</div>
       </div>
     </div>
     <div class="goldrule"></div>

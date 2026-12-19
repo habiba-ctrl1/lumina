@@ -546,9 +546,7 @@ export default function Navbar({ darkHero = false, locale: localeProp }: { darkH
 
               {/* CTA */}
               <Link
-                href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%20am%20interested%20in%20your%20event%20management%20services."
-                target="_blank"
-                rel="noopener noreferrer"
+                href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%20am%20interested%20in%20your%20event%20management%20services."
                 className="inline-flex items-center gap-2 text-white px-5 py-2.5 rounded-lg text-[13px] font-medium hover:opacity-90 transition-opacity duration-200"
                 style={{
                   background: "linear-gradient(135deg, #d97706 0%, #f59e0b 100%)",
@@ -806,9 +804,7 @@ export default function Navbar({ darkHero = false, locale: localeProp }: { darkH
 
                 {/* CTA */}
                 <Link
-                  href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%20am%20interested%20in%20your%20event%20management%20services."
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%20am%20interested%20in%20your%20event%20management%20services."
                   onClick={() => setIsOpen(false)}
                   className="flex items-center justify-center w-full text-white py-3.5 rounded-xl text-[14px] font-semibold transition-opacity hover:opacity-90"
                   style={{

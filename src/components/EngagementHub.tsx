@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ChevronDown, Star, Send, CheckCircle, HelpCircle, MessageSquare } from "lucide-react";
+import { Mail, ChevronDown, Star, Send, CheckCircle, HelpCircle, MessageSquare } from "lucide-react";
 import { useTranslations } from "next-intl";
 import Link from "next/link";
 
@@ -200,13 +200,11 @@ export default function EngagementHub() {
                       </p>
                     </div>
                     <Link
-                      href="https://wa.me/966539388072"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="shrink-0 inline-flex items-center gap-2 bg-[#25D366] text-white px-5 py-3 rounded-xl text-[13px] font-semibold transition-all hover:bg-[#1ebe5d] group"
-                      style={{ boxShadow: "0 2px 8px rgba(37,211,102,0.28)" }}
+                      href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry"
+                      className="shrink-0 inline-flex items-center gap-2 bg-[var(--primary)] text-white px-5 py-3 rounded-xl text-[13px] font-semibold transition-all hover:opacity-90 group"
+                      style={{ boxShadow: "0 2px 8px rgba(13,107,78,0.28)" }}
                     >
-                      <MessageSquare size={14} fill="white" />
+                      <Mail size={14} />
                       {tFaq("messageWhatsApp")}
                     </Link>
                   </div>

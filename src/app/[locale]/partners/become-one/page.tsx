@@ -150,14 +150,12 @@ export default function BecomeOne() {
               <div className="bg-emerald-950 p-8 rounded-sm text-white shadow-md border border-emerald-900 relative overflow-hidden">
                 <div className="absolute top-0 end-0 w-24 h-24 bg-gold-400/10 rounded-full blur-2xl -me-12 -mt-12" />
                 <h4 className="text-gold-400 text-[10px] font-bold uppercase tracking-widest mb-3">Direct Inquiry</h4>
-                <p className="text-emerald-200/80 text-[10px] mb-8 leading-relaxed">For high-level strategic inquiries or government relations, please contact us via WhatsApp.</p>
+                <p className="text-emerald-200/80 text-[10px] mb-8 leading-relaxed">For high-level strategic inquiries or government relations, please contact us by email.</p>
                 <a 
-                  href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%20want%20to%20discuss%20a%20strategic%20partnership."
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%20want%20to%20discuss%20a%20strategic%20partnership."
                   className="w-full bg-gold-400 text-sand-50 py-3 rounded-sm text-[9px] font-bold uppercase tracking-widest flex items-center justify-center gap-3 hover:bg-gold-500 transition-all"
                 >
-                  <MessageCircle size={14} /> Partner Hotline
+                  <Mail size={14} /> Partner Hotline
                 </a>
               </div>
             </div>

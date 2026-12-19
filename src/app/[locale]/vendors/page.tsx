@@ -3,7 +3,7 @@ import { hreflangAlternates } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import {
-  Utensils, Tv2, Flower2, Camera, Music2, Car, Building2, Tent,
+  Mail, Utensils, Tv2, Flower2, Camera, Music2, Car, Building2, Tent,
   Printer, Lightbulb, ShieldCheck, MoreHorizontal, Star, Clock,
   TrendingUp, BadgeCheck, Globe, MapPin, ChevronRight, MessageCircle,
 } from "lucide-react";
@@ -385,16 +385,14 @@ export default async function VendorsPage({ params }: PageProps) {
             Prefer to connect directly?
           </h3>
           <p className="text-neutral-500 text-[15px] mb-8">
-            Our partnerships team is available on WhatsApp for a quick conversation before you apply.
+            Our partnerships team is available by email for a quick conversation before you apply.
           </p>
           <a
-            href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%20am%20interested%20in%20becoming%20a%20vendor%20partner."
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 bg-[#25D366] hover:bg-[#20ba59] text-white px-8 py-4 rounded-xl text-[15px] font-medium transition-all duration-200"
-            style={{ boxShadow: "0 4px 16px rgba(37,211,102,0.25)" }}
+            href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%20am%20interested%20in%20becoming%20a%20vendor%20partner."
+            className="inline-flex items-center gap-3 bg-[var(--primary)] hover:opacity-90 text-white px-8 py-4 rounded-xl text-[15px] font-medium transition-all duration-200"
+            style={{ boxShadow: "0 4px 16px rgba(13,107,78,0.25)" }}
           >
-            <MessageCircle size={20} />
+            <Mail size={20} />
             Chat with Partnerships Team
           </a>
         </div>

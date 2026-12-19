@@ -70,7 +70,7 @@ export async function POST(request: Request) {
     const categories = strArr(body.categories);
     if (!companyName || !contactPerson || !whatsapp || !city || categories.length === 0) {
       return NextResponse.json(
-        { error: 'Please fill company name, contact person, WhatsApp, city and at least one service.' },
+        { error: 'Please fill company name, contact person, phone, city and at least one service.' },
         { status: 400 }
       );
     }

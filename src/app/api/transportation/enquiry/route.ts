@@ -16,7 +16,7 @@ import { clientIp, rateLimit } from "@/lib/transportation/rate-limit";
 // sends for them is ignored. Customers only ever see a reference or a generic
 // error; internals are never returned.
 
-const GENERIC_ERROR = "We couldn't save your enquiry. Please try again, or message us on WhatsApp.";
+const GENERIC_ERROR = "We couldn't save your enquiry. Please try again, or email us.";
 const MAX_BODY = 20_000;
 const MIN_FILL_MS = 3_000;
 const DUPLICATE_WINDOW_MS = 10 * 60 * 1000;

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowRight, MessageCircle } from "lucide-react";
+import { Mail, ArrowRight, MessageCircle } from "lucide-react";
 
 /**
  * "What do you need for your event?" — a 3-step requirement builder.
@@ -38,7 +38,7 @@ export default function RequirementBuilder({ locale = "en", prefix = "" }: { loc
   const target = selectedNeed
     ? `${prefix}${selectedNeed.href}?${new URLSearchParams({ event: EVENT_TO_FORM[event] ?? event, need: selectedNeed.en, city }).toString()}${selectedNeed.href.startsWith("/services") ? "#enquiry" : ""}`
     : "#";
-  const wa = `https://wa.me/966539388072?text=${encodeURIComponent(
+  const wa = `mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=${encodeURIComponent(
     `Hi SEM, I'm planning a ${event || "event"} in ${city} and need: ${selectedNeed?.en ?? "event services"}.`,
   )}`;
 
@@ -98,8 +98,8 @@ export default function RequirementBuilder({ locale = "en", prefix = "" }: { loc
         >
           {isAr ? "ابنِ متطلبات فعاليتي" : "Build My Event Requirement"} <ArrowRight size={16} className="rtl:rotate-180" />
         </a>
-        <a href={wa} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-xl border border-neutral-300 bg-white text-neutral-800 hover:text-[var(--primary)] hover:border-[var(--primary)] font-semibold text-[14px] transition-colors w-full sm:w-auto">
-          <MessageCircle size={16} /> {isAr ? "أو أرسلها عبر واتساب" : "Or send it on WhatsApp"}
+        <a href={wa} className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-xl border border-neutral-300 bg-white text-neutral-800 hover:text-[var(--primary)] hover:border-[var(--primary)] font-semibold text-[14px] transition-colors w-full sm:w-auto">
+          <Mail size={16} /> {isAr ? "أو أرسلها بالبريد الإلكتروني" : "Or send it by email"}
         </a>
       </div>
     </div>

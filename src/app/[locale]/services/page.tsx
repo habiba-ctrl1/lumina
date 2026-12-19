@@ -11,7 +11,7 @@ import ScrollProgress from "@/components/ScrollProgress";
 import Link from "next/link";
 import Image from "next/image";
 import {
-  Building2, Heart, Sun, Crown, Tent, Zap, Mic, Globe, ChevronRight, Gem,
+  Mail, Building2, Heart, Sun, Crown, Tent, Zap, Mic, Globe, ChevronRight, Gem,
   Phone, CheckCircle2, ShieldCheck, Clock, Languages, Award, TrendingUp,
   Layers, Landmark, Briefcase, Music, Car, KeyRound, Cake, MonitorPlay, Speaker, UtensilsCrossed, Lightbulb, Flower2,
 } from "lucide-react";
@@ -363,7 +363,6 @@ const jsonLd = {
         "addressRegion": "Riyadh",
         "addressCountry": "SA",
       },
-      "telephone": "+966539388072",
       "knowsAbout": [
         "Event management", "Corporate event planning", "Luxury wedding planning",
         "Exhibition management", "Conference organizing", "Event production",
@@ -486,10 +485,10 @@ export default async function ServicesPage() {
             Request a Free Proposal
           </Link>
           <a
-            href="https://wa.me/966539388072" target="_blank" rel="noopener noreferrer"
+            href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry"
             className="inline-flex items-center justify-center gap-2 px-9 py-4 border border-neutral-200 text-neutral-700 font-semibold uppercase tracking-widest hover:border-[var(--primary)] hover:text-[var(--primary)] transition-all text-[13px] rounded-xl w-full sm:w-auto"
           >
-            <Phone size={15} /> Speak to Our Team
+            <Mail size={15} /> Speak to Our Team
           </a>
         </div>
       </div>
@@ -851,12 +850,10 @@ export default async function ServicesPage() {
               </ul>
               <div className="flex flex-wrap items-center gap-4 pt-2">
                 <a
-                  href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20discuss%20an%20event."
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20discuss%20an%20event."
                   className="inline-flex items-center gap-2 text-white/90 text-sm font-semibold border-b border-white/30 pb-1 hover:border-[#C5A880] hover:text-[#C5A880] transition-colors"
                 >
-                  <Phone size={15} /> Or message us on WhatsApp
+                  <Mail size={15} /> Or email us
                 </a>
               </div>
             </div>

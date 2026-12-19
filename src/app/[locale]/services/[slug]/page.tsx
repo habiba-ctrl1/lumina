@@ -1419,9 +1419,7 @@ export default async function PseoServicePage({
               )}
             </p>
             <a
-              href="https://wa.me/966539388072"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry"
               className="inline-block px-10 py-4 bg-gold-400 text-ink-950 font-bold uppercase tracking-widest hover:bg-gold-500 transition-all shadow-lg"
             >
               {isAr ? `استشر خبراءنا في ${data.cityAr}` : `Consult Our ${data.city} Experts`}
@@ -1479,9 +1477,7 @@ export default async function PseoServicePage({
                   : `Get a bespoke proposal from our ${data.city} team — no obligation, no one-size-fits-all packages.`}
               </p>
               <a
-                href="https://wa.me/966539388072"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry"
                 className="inline-block px-8 py-4 bg-[var(--primary)] text-white font-bold uppercase tracking-[0.15em] text-[11px] rounded-sm hover:bg-[var(--primary-dark)] transition-colors shadow-md"
               >
                 {isAr ? "احصل على استشارة مجانية" : "Get a Free Consultation"}

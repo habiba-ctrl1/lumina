@@ -538,13 +538,11 @@ export default async function LocationsPage() {
               Request a Proposal
             </Link>
             <a
-              href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%20am%20interested%20in%20your%20event%20management%20services."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-sm bg-[#25D366] text-white text-sm font-semibold hover:scale-105 transition-transform"
-              style={{ boxShadow: "0 6px 18px rgba(37,211,102,0.30), inset 0 1px 0 rgba(255,255,255,0.18)" }}
+              href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%20am%20interested%20in%20your%20event%20management%20services."
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-sm bg-[var(--primary)] text-white text-sm font-semibold hover:scale-105 transition-transform"
+              style={{ boxShadow: "0 6px 18px rgba(13,107,78,0.30), inset 0 1px 0 rgba(255,255,255,0.18)" }}
             >
-              Chat on WhatsApp
+              Email us
             </a>
           </div>
         </div>

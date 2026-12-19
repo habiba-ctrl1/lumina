@@ -8,7 +8,7 @@ import ServiceLeadForm from "@/components/ServiceLeadForm";
 import PartnerNetworkGallery from "@/components/PartnerNetworkGallery";
 import Image from "next/image";
 import Link from "next/link";
-import { Briefcase, Layout, Monitor, Globe, Users, PenTool, Lightbulb, TrendingUp, Award, ChevronRight, CheckCircle2, Phone } from "lucide-react";
+import { Mail, Briefcase, Layout, Monitor, Globe, Users, PenTool, Lightbulb, TrendingUp, Award, ChevronRight, CheckCircle2, Phone } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLocale } from "next-intl";
 
@@ -27,7 +27,6 @@ export default function ExhibitionsPage() {
           "addressLocality": "Riyadh",
           "addressCountry": "SA"
         },
-        "telephone": "+966539388072"
       },
       {
         "@type": "FAQPage",
@@ -239,10 +238,10 @@ export default function ExhibitionsPage() {
               {isAr ? "نظّم معرضك" : "Organize Your Expo"}
             </Link>
             <a
-              href="https://wa.me/966539388072" target="_blank" rel="noopener noreferrer"
+              href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry"
               className="inline-flex items-center justify-center gap-2 px-9 py-4 border border-neutral-200 text-neutral-700 font-semibold uppercase tracking-widest hover:border-[var(--primary)] hover:text-[var(--primary)] transition-all text-[13px] rounded-xl w-full sm:w-auto"
             >
-              <Phone size={15} /> {isAr ? "احجز مساحة عرض" : "Book Exhibition Space"}
+              <Mail size={15} /> {isAr ? "احجز مساحة عرض" : "Book Exhibition Space"}
             </a>
           </div>
         </div>
@@ -390,7 +389,7 @@ export default function ExhibitionsPage() {
             </div>
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
               <a href="#expo-enquiry" className="inline-flex items-center justify-center h-12 px-7 rounded-xl bg-[var(--primary)] text-white hover:text-white hover:bg-[var(--primary-dark)] font-semibold text-[14px] transition-colors">{isAr ? "ناقش متطلبات جناحك" : "Discuss Your Stand Requirements"}</a>
-              <a href="https://wa.me/966539388072?text=Hi%20SEM%2C%20I%20need%20an%20exhibition%20stand%20in%20Riyadh." target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-xl border border-neutral-300 bg-white text-neutral-800 hover:text-[var(--primary)] hover:border-[var(--primary)] font-semibold text-[14px] transition-colors"><Phone size={15} /> {isAr ? "راسلنا واتساب" : "WhatsApp SEM"}</a>
+              <a href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20SEM%2C%20I%20need%20an%20exhibition%20stand%20in%20Riyadh." className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-xl border border-neutral-300 bg-white text-neutral-800 hover:text-[var(--primary)] hover:border-[var(--primary)] font-semibold text-[14px] transition-colors"><Mail size={15} /> {isAr ? "راسلنا بالبريد" : "Email SEM"}</a>
             </div>
           </div>
         </section>
@@ -474,12 +473,10 @@ export default function ExhibitionsPage() {
                   ))}
                 </ul>
                 <a
-                  href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20exhibit%20at%20a%20Saudi%20trade%20show."
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20exhibit%20at%20a%20Saudi%20trade%20show."
                   className="inline-flex items-center gap-2 text-white/90 text-sm font-semibold border-b border-white/30 pb-1 hover:border-[#C5A880] hover:text-[#C5A880] transition-colors"
                 >
-                  <Phone size={15} /> {isAr ? "أو راسلنا عبر واتساب" : "Or message us on WhatsApp"}
+                  <Mail size={15} /> {isAr ? "أو راسلنا بالبريد الإلكتروني" : "Or email us"}
                 </a>
               </div>
               <ServiceLeadForm

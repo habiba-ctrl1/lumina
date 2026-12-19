@@ -73,11 +73,11 @@ export interface ServiceLeadFormProps {
 }
 
 const UI = {
-  en: { service: "Service Required", name: "Full Name", email: "Email", workEmail: "Work Email", whatsapp: "WhatsApp Number", phone: "Phone / WhatsApp", city: "City", venue: "Venue / Location", venuePh: "Venue name or district (if known)", budget: "Budget Range", optional: "(optional)", serviceDetails: "Service details", contact: "Preferred Contact Method", select: "Select...", namePh: "Your name", companyPh: "Company name", processing: "Processing...", footer: "Confidential · No obligation · Pricing confirmed only after supplier availability is checked", success: "Thank you — your request has been received. We'll review your requirements and contact you by your preferred method.", error: "Something went wrong. Please try again or message us on WhatsApp." },
-  ar: { service: "الخدمة المطلوبة", name: "الاسم الكامل", email: "البريد الإلكتروني", workEmail: "البريد الإلكتروني", whatsapp: "رقم واتساب", phone: "الهاتف / واتساب", city: "المدينة", venue: "الموقع / القاعة", venuePh: "اسم القاعة أو الحي (إن وُجد)", budget: "نطاق الميزانية", optional: "(اختياري)", serviceDetails: "تفاصيل الخدمة", contact: "طريقة التواصل المفضّلة", select: "اختر...", namePh: "اسمك", companyPh: "اسم الشركة", processing: "جارٍ الإرسال...", footer: "سرّي · دون التزام · تُؤكَّد الأسعار بعد التحقق من توفّر المزوّد", success: "شكرًا لك — استلمنا طلبك. سنراجع متطلباتك ونتواصل معك بالطريقة التي تفضّلها.", error: "حدث خطأ. يرجى المحاولة مرة أخرى أو مراسلتنا عبر واتساب." },
+  en: { service: "Service Required", name: "Full Name", email: "Email", workEmail: "Work Email", phone: "Phone Number", city: "City", venue: "Venue / Location", venuePh: "Venue name or district (if known)", budget: "Budget Range", optional: "(optional)", serviceDetails: "Service details", contact: "Preferred Contact Method", select: "Select...", namePh: "Your name", companyPh: "Company name", processing: "Processing...", footer: "Confidential · No obligation · Pricing confirmed only after supplier availability is checked", success: "Thank you — your request has been received. We'll review your requirements and contact you by your preferred method.", error: "Something went wrong. Please try again or email us." },
+  ar: { service: "الخدمة المطلوبة", name: "الاسم الكامل", email: "البريد الإلكتروني", workEmail: "البريد الإلكتروني", phone: "رقم الهاتف", city: "المدينة", venue: "الموقع / القاعة", venuePh: "اسم القاعة أو الحي (إن وُجد)", budget: "نطاق الميزانية", optional: "(اختياري)", serviceDetails: "تفاصيل الخدمة", contact: "طريقة التواصل المفضّلة", select: "اختر...", namePh: "اسمك", companyPh: "اسم الشركة", processing: "جارٍ الإرسال...", footer: "سرّي · دون التزام · تُؤكَّد الأسعار بعد التحقق من توفّر المزوّد", success: "شكرًا لك — استلمنا طلبك. سنراجع متطلباتك ونتواصل معك بالطريقة التي تفضّلها.", error: "حدث خطأ. يرجى المحاولة مرة أخرى أو مراسلتنا عبر واتساب." },
 } as const;
 
-const CONTACT_LABELS_AR: Record<string, string> = { WhatsApp: "واتساب", "Phone call": "اتصال هاتفي", Email: "البريد الإلكتروني" };
+const CONTACT_LABELS_AR: Record<string, string> = { "Phone call": "اتصال هاتفي", Email: "البريد الإلكتروني" };
 
 const DEFAULT_EVENT_TYPES = [
   "Corporate Summit / Conference",
@@ -98,7 +98,7 @@ const DEFAULT_BUDGETS = [
   "SAR 100,000+",
 ];
 
-const CONTACT_METHODS = ["WhatsApp", "Phone call", "Email"];
+const CONTACT_METHODS = ["Email", "Phone call"];
 
 export default function ServiceLeadForm({
   source = "service_page",
@@ -141,7 +141,7 @@ export default function ServiceLeadForm({
     service: defaultService,
     venue: "",
     budget: "",
-    preferredContact: "WhatsApp",
+    preferredContact: "Email",
   });
 
   const [formData, setFormData] = useState(emptyForm);
@@ -285,11 +285,11 @@ export default function ServiceLeadForm({
 
           <div className="space-y-2">
             <label className={labelClass}>
-              {qualified ? <>{t.email} <span className="text-neutral-400 font-normal">{t.optional}</span></> : <>{t.workEmail} {required}</>}
+              {qualified ? t.email : t.workEmail} {required}
             </label>
             <input
               type="email"
-              required={!qualified}
+              required
               autoComplete="email"
               placeholder="you@company.com"
               className={inputClass("email")}
@@ -303,11 +303,10 @@ export default function ServiceLeadForm({
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           <div className="space-y-2">
             <label className={labelClass}>
-              {qualified ? <>{t.whatsapp} {required}</> : t.phone}
+              {t.phone} <span className="text-neutral-400 font-normal">{t.optional}</span>
             </label>
             <input
               type="tel"
-              required={qualified}
               autoComplete="tel"
               placeholder="+966 50 123 4567"
               className={inputClass("phone")}

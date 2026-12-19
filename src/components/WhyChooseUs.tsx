@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
-import { ShieldCheck, Users, Clock, Sparkles, HeartHandshake, Globe, ArrowRight, MessageCircle } from "lucide-react";
+import { Mail, ShieldCheck, Users, Clock, Sparkles, HeartHandshake, Globe, ArrowRight, MessageCircle } from "lucide-react";
 import SectionWrapper from "./SectionWrapper";
 import { useTranslations } from "next-intl";
 
@@ -87,13 +87,11 @@ export default function WhyChooseUs() {
                 </p>
                 <div className="flex flex-col gap-3">
                   <Link 
-                    href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%20would%20like%20to%20request%20a%20consultation%20for%20my%20upcoming%20event."
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-full bg-[#25D366] text-white py-3 rounded-xl text-[13px] font-medium flex items-center justify-center gap-2 hover:bg-[#20ba59] transition-all duration-200"
-                    style={{ boxShadow: "0 2px 6px rgba(37,211,102,0.15)" }}
+                    href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%20would%20like%20to%20request%20a%20consultation%20for%20my%20upcoming%20event."
+                    className="w-full bg-[var(--primary)] text-white py-3 rounded-xl text-[13px] font-medium flex items-center justify-center gap-2 hover:opacity-90 transition-all duration-200"
+                    style={{ boxShadow: "0 2px 6px rgba(13,107,78,0.15)" }}
                   >
-                    <MessageCircle size={16} />
+                    <Mail size={16} />
                     {t("chatWhatsApp")}
                   </Link>
                   <Link 

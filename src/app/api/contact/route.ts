@@ -36,8 +36,9 @@ export async function POST(request: Request) {
 
     console.log('Incoming Inquiry:', { name, email, eventType, inquiryType: isVendor ? 'vendor' : 'client' });
 
-    if (!name || !email || !message) {
-      return NextResponse.json({ error: 'Name, message, and an email or WhatsApp number are required.' }, { status: 400 });
+    // Client enquiries need a real email address; vendors may still send a phone only.
+    if (!name || !email || !message || (!isVendor && !hasRealEmail)) {
+      return NextResponse.json({ error: 'Name, email and message are required.' }, { status: 400 });
     }
 
     // All inbound client leads are routed to Habiba Asghar (single point of ownership).
@@ -365,10 +366,10 @@ export async function POST(request: Request) {
                   A member of our senior concierge team will be in touch with you <strong>the same day</strong> to discuss your vision in detail and outline the exact next steps to bring your event to life.
                 </p>
 
-                <!-- WhatsApp CTA -->
+                <!-- Email CTA -->
                 <div style="text-align: center; margin: 0 0 32px 0;">
-                  <p style="color: #888; font-size: 13px; margin: 0 0 14px 0;">Prefer to talk now? Reach us instantly on WhatsApp.</p>
-                  <a href="https://wa.me/966539388072?text=${encodeURIComponent(`Hi Saudi Event Management, I just submitted an inquiry about my ${eventType || 'event'} and would like to discuss it.`)}" style="display: inline-block; background-color: #25D366; color: #ffffff; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 36px; border-radius: 8px; letter-spacing: 0.3px;">Chat with us on WhatsApp</a>
+                  <p style="color: #888; font-size: 13px; margin: 0 0 14px 0;">Have more details to share? Write to us directly.</p>
+                  <a href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=${encodeURIComponent(`Hi Saudi Event Management, I just submitted an inquiry about my ${eventType || 'event'} and would like to discuss it.`)}" style="display: inline-block; background-color: #0d6b4e; color: #ffffff; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 36px; border-radius: 8px; letter-spacing: 0.3px;">Email Us</a>
                 </div>
 
                 <!-- Sign-off -->

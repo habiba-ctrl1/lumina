@@ -97,7 +97,7 @@ function ackHtml({ reference, enquiry: e }: NotifyLead): string {
   <p>Thank you for your transportation enquiry. We have received it and our team will review the route, passenger requirements, vehicle preference and timing before replying.</p>
   <p style="background:#faf9f7;border-left:3px solid #c5a059;padding:12px 16px"><strong>Your reference: ${esc(reference)}</strong><br>${esc(place(e.originCity, e.originCountry, ""))} → ${esc(place(e.destinationCity, e.destinationCountry, ""))} · ${esc(e.travelDate)}</p>
   <p>Please note that this message confirms receipt of your enquiry only. Vehicle availability, route feasibility and pricing are confirmed in a written quotation, and nothing is booked until you accept it.</p>
-  <p>To add details, simply reply to this email or message us on <a href="https://wa.me/966539388072" style="color:#8a6d2f">WhatsApp</a> quoting your reference.</p>
+  <p>To add details, simply reply to this email or send us an <a href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry" style="color:#8a6d2f">email</a> quoting your reference.</p>
   <p style="margin-top:28px">Kind regards,<br><span style="color:#8a6d2f">Saudi Event Management</span></p>
 </div>`;
 }

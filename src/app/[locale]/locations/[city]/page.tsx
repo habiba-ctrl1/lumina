@@ -1005,7 +1005,6 @@ export default async function DynamicLocationPage({ params }: PageProps) {
         "description": d.description,
         "image": `https://saudieventmanagement.com${heroImage}`,
         "url": canonicalUrl,
-        "telephone": "+966539388072",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": d.name,

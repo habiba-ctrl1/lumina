@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { MessageCircle, ArrowRight } from "lucide-react";
+import { Mail, ArrowRight } from "lucide-react";
 import {
   COUNTRIES,
   VEHICLE_CLASSES,
@@ -167,12 +167,9 @@ export default function RouteSelector() {
             </a>
             <a
               href={waUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => trackTransportEvent("transport_whatsapp_click", { service_category: category, placement: "route_selector" })}
               className="inline-flex items-center gap-2 rounded-md border border-white/25 px-4 py-2.5 font-medium text-white hover:bg-white/10"
             >
-              <MessageCircle size={15} aria-hidden /> Send on WhatsApp
+              <Mail size={15} aria-hidden /> Send by email
             </a>
           </div>
         </div>

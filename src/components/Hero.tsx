@@ -4,7 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, CheckCircle, MessageCircle } from "lucide-react";
+import { Mail, ArrowRight, CheckCircle, MessageCircle } from "lucide-react";
 import { trackLead } from "@/lib/analytics";
 import { useTranslations } from "next-intl";
 import { useParams } from "next/navigation";
@@ -173,17 +173,15 @@ export default function Hero() {
               <ArrowRight size={14} className={isRtl ? "rotate-180" : ""} />
             </Link>
 
-            {/* Secondary — WhatsApp */}
+            {/* Secondary — email */}
             <a
-              href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20discuss%20my%20event."
-              target="_blank"
-              rel="noopener noreferrer"
+              href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20discuss%20my%20event."
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-[13px] font-semibold text-white transition-all duration-200 hover:scale-[1.02]"
-              style={{ background: "rgba(37,211,102,0.16)", border: "1px solid rgba(37,211,102,0.55)" }}
-              aria-label={isRtl ? "تواصل عبر واتساب" : "Chat on WhatsApp"}
+              style={{ background: "rgba(13,107,78,0.16)", border: "1px solid rgba(13,107,78,0.55)" }}
+              aria-label={isRtl ? "تواصل عبر البريد" : "Email us"}
             >
-              <MessageCircle size={15} className="text-[#25D366]" fill="#25D366" />
-              {isRtl ? "واتساب" : "WhatsApp Us"}
+              <Mail size={15} className="text-white" />
+              {isRtl ? "راسلنا" : "Email Us"}
             </a>
 
             {/* Tertiary — Portfolio */}

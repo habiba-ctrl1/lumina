@@ -9,7 +9,7 @@ import ScrollProgress from "@/components/ScrollProgress";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import ServiceLeadForm from "@/components/ServiceLeadForm";
 import {
-  Mic, Users, Monitor, Headphones, Video,
+  Mail, Mic, Users, Monitor, Headphones, Video,
   ClipboardList, Shield, ChevronRight, Award, Phone, CheckCircle2,
 } from "lucide-react";
 
@@ -224,7 +224,7 @@ const cAr = {
     "بث هجين وترجمة فورية",
     "بروتوكول كبار الشخصيات والوزاري والدبلوماسي",
   ],
-  formWhatsapp: "أو راسلنا عبر واتساب",
+  formWhatsapp: "أو راسلنا بالبريد الإلكتروني",
   resLabel: "معرفة المؤتمرات",
   resH2a: "موارد",
   resH2b: "التخطيط",
@@ -355,10 +355,10 @@ export default async function ConferencesPage() {
               Request a PCO Proposal
             </Link>
             <a
-              href="https://wa.me/966539388072" target="_blank" rel="noopener noreferrer"
+              href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry"
               className="inline-flex items-center justify-center gap-2 px-9 py-4 border border-neutral-200 text-neutral-700 font-semibold uppercase tracking-widest hover:border-[var(--primary)] hover:text-[var(--primary)] transition-all text-[13px] rounded-xl w-full sm:w-auto"
             >
-              <Phone size={15} /> Speak to a Conference Director
+              <Mail size={15} /> Speak to a Conference Director
             </a>
           </div>
         </div>
@@ -499,12 +499,10 @@ export default async function ConferencesPage() {
                   ))}
                 </ul>
                 <a
-                  href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20organise%20a%20conference%20in%20Saudi%20Arabia."
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20organise%20a%20conference%20in%20Saudi%20Arabia."
                   className="inline-flex items-center gap-2 text-white/90 text-sm font-semibold border-b border-white/30 pb-1 hover:border-[#C5A880] hover:text-[#C5A880] transition-colors"
                 >
-                  <Phone size={15} /> {isAr ? cAr.formWhatsapp : "Or message us on WhatsApp"}
+                  <Mail size={15} /> {isAr ? cAr.formWhatsapp : "Or email us"}
                 </a>
               </div>
               <ServiceLeadForm

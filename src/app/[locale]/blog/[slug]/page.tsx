@@ -4,7 +4,7 @@ import { useParams } from "next/navigation";
 import { useLocale } from "next-intl";
 import { motion } from "framer-motion";
 import {
-  ArrowLeft, ArrowRight, Lightbulb, TrendingUp,
+  Mail, ArrowLeft, ArrowRight, Lightbulb, TrendingUp,
   AlertTriangle, CheckCircle, ArrowUpRight, Clock,
   Calendar, MessageCircle, ListChecks, HelpCircle, Plus,
 } from "lucide-react";
@@ -104,7 +104,7 @@ const UI = {
     previous: "Previous", next: "Next", continueReading: "Continue Reading",
     moreInsights: "More", insightsWord: "Insights", viewAll: "View all articles",
     readArticle: "Read article", notFound: "Article Not Found", backJournal: "Back to Journal",
-    whatsappCta: "Chat on WhatsApp",
+    whatsappCta: "Email us",
     tipLabels: { tip: "Expert Tip", insight: "Industry Insight", mistake: "Common Pitfall", recommendation: "Our Recommendation" },
   },
   ar: {
@@ -121,7 +121,7 @@ const UI = {
     previous: "السابق", next: "التالي", continueReading: "تابع القراءة",
     moreInsights: "المزيد من", insightsWord: "الرؤى", viewAll: "عرض كل المقالات",
     readArticle: "اقرأ المقال", notFound: "المقال غير موجود", backJournal: "العودة إلى المدوّنة",
-    whatsappCta: "تواصل عبر واتساب",
+    whatsappCta: "تواصل عبر البريد",
     tipLabels: { tip: "نصيحة الخبير", insight: "رؤية القطاع", mistake: "خطأ شائع", recommendation: "توصيتنا" },
   },
 };
@@ -385,12 +385,10 @@ export default function BlogPostPage() {
           />
           <div className="flex flex-wrap gap-3">
             <a
-              href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%20would%20like%20a%20cost%20estimate%20for%20my%20event."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#25D366] text-white px-5 py-3 rounded-full text-sm font-semibold hover:opacity-90 transition-opacity"
+              href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%20would%20like%20a%20cost%20estimate%20for%20my%20event."
+              className="inline-flex items-center gap-2 bg-[var(--primary)] text-white px-5 py-3 rounded-full text-sm font-semibold hover:opacity-90 transition-opacity"
             >
-              <MessageCircle size={16} /> {t.whatsappCta}
+              <Mail size={16} /> {t.whatsappCta}
             </a>
             <Link
               href={lp("/contact")}

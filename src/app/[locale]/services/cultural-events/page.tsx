@@ -7,7 +7,7 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import ServiceLeadForm from "@/components/ServiceLeadForm";
 import Image from "next/image";
 import Link from "next/link";
-import { Moon, Star, Flag, Gift, Landmark, Award, ChevronRight, Phone, CheckCircle2, Building2, GraduationCap, Users, CalendarDays, Clock, Sparkles } from "lucide-react";
+import { Mail, Moon, Star, Flag, Gift, Landmark, Award, ChevronRight, Phone, CheckCircle2, Building2, GraduationCap, Users, CalendarDays, Clock, Sparkles } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLocale } from "next-intl";
 
@@ -170,10 +170,10 @@ export default function SeasonalEventsPage() {
               {isAr ? "اطلب عرض سعر اليوم الوطني" : "Request a National Day Quote"}
             </Link>
             <a
-              href="https://wa.me/966539388072" target="_blank" rel="noopener noreferrer"
+              href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry"
               className="inline-flex items-center justify-center gap-2 px-9 py-4 border border-neutral-200 text-neutral-700 font-semibold uppercase tracking-widest hover:border-[var(--primary)] hover:text-[var(--primary)] transition-all text-[13px] rounded-xl w-full sm:w-auto"
             >
-              <Phone size={15} /> {isAr ? "تحدّث إلى فريق الفعاليات" : "Talk to Our Events Team"}
+              <Mail size={15} /> {isAr ? "تحدّث إلى فريق الفعاليات" : "Talk to Our Events Team"}
             </a>
           </div>
         </div>
@@ -256,9 +256,7 @@ export default function SeasonalEventsPage() {
                     {isAr ? "اطلب عرض سعر اليوم الوطني" : "Request a National Day Quote"}
                   </Link>
                   <a
-                    href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20a%20quote%20for%20National%20Day%20corporate%20gifts%20%26%20giveaways."
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20a%20quote%20for%20National%20Day%20corporate%20gifts%20%26%20giveaways."
                     className="inline-flex items-center justify-center gap-2 px-7 py-3.5 border border-neutral-200 text-neutral-700 font-semibold uppercase tracking-widest hover:border-[var(--primary)] hover:text-[var(--primary)] transition-all text-[12px] rounded-xl"
                   >
                     <Gift size={15} /> {isAr ? "هدايا وتوزيعات اليوم الوطني" : "National Day Gifts & Giveaways"}
@@ -353,9 +351,7 @@ export default function SeasonalEventsPage() {
                     <p className={`text-sm leading-relaxed ${seg.cta ? "text-white/70" : "text-gray-500"}`}>{seg.d}</p>
                     {seg.cta && (
                       <a
-                        href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20a%20quote%20for%20National%20Day%20corporate%20gifts%20%26%20giveaways."
-                        target="_blank"
-                        rel="noopener noreferrer"
+                        href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20a%20quote%20for%20National%20Day%20corporate%20gifts%20%26%20giveaways."
                         className="inline-flex items-center gap-2 mt-5 text-[#C5A880] text-xs font-bold uppercase tracking-widest border-b border-[#C5A880]/40 pb-1 hover:border-[#C5A880] transition-colors"
                       >
                         {isAr ? "اطلب عرض هدايا اليوم الوطني" : "Request a National Day Gifting Quote"} <ChevronRight size={12} />
@@ -639,12 +635,10 @@ export default function SeasonalEventsPage() {
                   ))}
                 </ul>
                 <a
-                  href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20plan%20a%20cultural%20or%20national%20event."
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20plan%20a%20cultural%20or%20national%20event."
                   className="inline-flex items-center gap-2 text-white/90 text-sm font-semibold border-b border-white/30 pb-1 hover:border-[#C5A880] hover:text-[#C5A880] transition-colors"
                 >
-                  <Phone size={15} /> {isAr ? "أو راسلنا عبر واتساب" : "Or message us on WhatsApp"}
+                  <Mail size={15} /> {isAr ? "أو راسلنا بالبريد الإلكتروني" : "Or email us"}
                 </a>
               </div>
               <ServiceLeadForm

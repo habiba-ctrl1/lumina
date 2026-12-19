@@ -7,7 +7,7 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import ServiceLeadForm from "@/components/ServiceLeadForm";
 import Image from "next/image";
 import Link from "next/link";
-import { Heart, Stars, MapPin, Sparkles, Utensils, Music, Camera, Gift, ChevronRight, Phone, CheckCircle2 } from "lucide-react";
+import { Mail, Heart, Stars, MapPin, Sparkles, Utensils, Music, Camera, Gift, ChevronRight, Phone, CheckCircle2 } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLocale } from "next-intl";
 
@@ -37,7 +37,6 @@ export default function WeddingsPage() {
             "addressLocality": "Riyadh",
             "addressCountry": "SA"
           },
-          "telephone": "+966539388072"
         },
         "areaServed": ["Riyadh", "Jeddah", "Dammam", "KSA"],
         "hasOfferCatalog": {
@@ -168,10 +167,10 @@ export default function WeddingsPage() {
               Start Planning Your Dream
             </Link>
             <a
-              href="https://wa.me/966539388072" target="_blank" rel="noopener noreferrer"
+              href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry"
               className="inline-flex items-center justify-center gap-2 px-9 py-4 border border-neutral-200 text-neutral-700 font-semibold uppercase tracking-widest hover:border-[var(--primary)] hover:text-[var(--primary)] transition-all text-[13px] rounded-xl w-full sm:w-auto"
             >
-              <Phone size={15} /> Speak to a Wedding Planner
+              <Mail size={15} /> Speak to a Wedding Planner
             </a>
           </div>
         </div>
@@ -539,12 +538,10 @@ export default function WeddingsPage() {
                   ))}
                 </ul>
                 <a
-                  href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20plan%20a%20luxury%20wedding."
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20to%20plan%20a%20luxury%20wedding."
                   className="inline-flex items-center gap-2 text-white/90 text-sm font-semibold border-b border-white/30 pb-1 hover:border-[#C5A880] hover:text-[#C5A880] transition-colors"
                 >
-                  <Phone size={15} /> {isAr ? "أو راسلنا عبر واتساب" : "Or message us on WhatsApp"}
+                  <Mail size={15} /> {isAr ? "أو راسلنا بالبريد الإلكتروني" : "Or email us"}
                 </a>
               </div>
               <ServiceLeadForm

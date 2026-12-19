@@ -164,7 +164,6 @@ const organizationSchema = {
   image: "https://saudieventmanagement.com/hero_bg.webp",
   description:
     "Saudi Event Management (SEM) is an event-services coordination platform for Saudi Arabia. SEM qualifies event requirements and coordinates suitable Saudi-based vendors and partners for corporate events, exhibitions, weddings, conferences, event production, catering, valet parking and VIP transportation, with Riyadh as its main market.",
-  telephone: "+966539388072",
   email: "infosaudieventmanagement@gmail.com",
   areaServed: [
     {

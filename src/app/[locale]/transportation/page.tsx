@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import {
-  ArrowRight, Briefcase, ChevronDown, ClipboardList, Compass, FileCheck2, Globe2,
+  Mail, ArrowRight, Briefcase, ChevronDown, ClipboardList, Compass, FileCheck2, Globe2,
   MessageCircle, Route, UserCheck, Users,
-} from "lucide-react";
+} from "lucide-react"; 
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
@@ -376,8 +376,8 @@ export default function TransportationPage() {
               <p className="mt-5 leading-relaxed text-white/75">
                 Our team reviews the route, passenger requirements, vehicle preference and timing before preparing a tailored quotation. Submitting an enquiry does not confirm availability or a booking.
               </p>
-              <a href={wa} target="_blank" rel="noopener noreferrer" className="mt-7 inline-flex items-center gap-2 rounded-md border border-white/25 px-5 py-3 text-sm font-medium text-white hover:bg-white/10">
-                <MessageCircle size={16} aria-hidden /> Or message us on WhatsApp
+              <a href={wa} className="mt-7 inline-flex items-center gap-2 rounded-md border border-white/25 px-5 py-3 text-sm font-medium text-white hover:bg-white/10">
+                <Mail size={16} aria-hidden /> Or email us
               </a>
             </div>
             <div className="lg:col-span-7">

@@ -142,7 +142,6 @@ const jsonLd = {
           },
         ],
       },
-      "telephone": "+966539388072",
       "knowsAbout": [
         "Maraya Concert Hall AlUla (world's largest mirrored building)",
         "Hegra (Mada'in Saleh) UNESCO World Heritage Site",

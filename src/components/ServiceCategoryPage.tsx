@@ -8,7 +8,7 @@ import ServiceLeadForm from "@/components/ServiceLeadForm";
 import EventIntentTabs from "@/components/services/EventIntentTabs";
 import RequirementBuilder from "@/components/services/RequirementBuilder";
 import {
-  ArrowRight, CheckCircle2, ChevronDown, ChevronRight, MessageCircle, ShieldCheck, ClipboardList, Handshake,
+  Mail, ArrowRight, CheckCircle2, ChevronDown, ChevronRight, MessageCircle, ShieldCheck, ClipboardList, Handshake,
   UtensilsCrossed, Coffee, ChefHat, Users, Clock, Leaf, Sparkles, Monitor, Sun, Layers, Play, Wrench, Truck,
   Speaker, Mic, SlidersHorizontal, Headphones, Radio, Lightbulb, Flashlight, Palette, Flower2, Sofa, Frame,
   DoorOpen, KeyRound, Car, PlaneLanding, Shield, Route, Crown, Music, Disc3, Star, MapPin, Accessibility,
@@ -26,7 +26,7 @@ import type { Card, IconKey } from "@/lib/service-categories/types";
  */
 
 const SITE = "https://saudieventmanagement.com";
-const WHATSAPP = "966539388072";
+const CONTACT_EMAIL = "infosaudieventmanagement@gmail.com";
 
 const ICONS: Record<IconKey, LucideIcon> = {
   utensils: UtensilsCrossed, coffee: Coffee, chef: ChefHat, users: Users, clock: Clock, leaf: Leaf, sparkles: Sparkles,
@@ -39,7 +39,7 @@ const ICONS: Record<IconKey, LucideIcon> = {
 
 const UI = {
   en: {
-    home: "Home", services: "Services", quote: "Request a Quote", whatsapp: "WhatsApp SEM", discuss: "Discuss Your Requirements",
+    home: "Home", services: "Services", quote: "Request a Quote", whatsapp: "Email SEM", discuss: "Discuss Your Requirements",
     trust: "Availability and pricing are confirmed according to your event date, venue and requirements.",
     howSem: "How SEM works", step1: "You share the brief", step1d: "Event type, date, venue, guest count and requirements.",
     step2: "We match local partners", step2d: "Suitable Saudi-based providers with availability for your date.",
@@ -47,7 +47,7 @@ const UI = {
     scope: "Capabilities", services2: "Services", typical: "Typical use", explore: "Get options",
     midTitle: "Have a date and venue in mind?", midText: "Send the basics now — we'll ask for anything else we need.",
     flowLabel: "How it's specified", enquiry: "Check Availability", enquiryLead: "The more detail you share, the more accurate the options. Send what you have — we'll ask for the rest.",
-    prefer: "Prefer WhatsApp? Message SEM directly", idealLabel: "Use Cases", processLabel: "Process", pricing: "Pricing",
+    prefer: "Prefer email? Write to SEM directly", idealLabel: "Use Cases", processLabel: "Process", pricing: "Pricing",
     infoLabel: "Quote checklist", model: "Our Model", quality: "Quality", useCases: "Examples", galleryNote: "Representative service setups — not SEM project photos.",
     riyadh: "Riyadh", faq: "Frequently asked questions", related: "Related services", all: "All services",
     finalTitle: "Ready to check options for your event?", finalText: "Availability and pricing depend on the service, date, venue and supplier. Send your requirements and SEM will come back with suitable options.",
@@ -56,7 +56,7 @@ const UI = {
     builderTitle: "What do you need for your event?", builderLead: "Three quick choices — we take you to the right enquiry form with your answers filled in.", subjectTo: "Subject to availability",
   },
   ar: {
-    home: "الرئيسية", services: "الخدمات", quote: "اطلب عرض سعر", whatsapp: "راسلنا واتساب", discuss: "ناقش متطلباتك",
+    home: "الرئيسية", services: "الخدمات", quote: "اطلب عرض سعر", whatsapp: "راسلنا بالبريد", discuss: "ناقش متطلباتك",
     trust: "يُؤكَّد التوفّر والسعر وفق تاريخ فعاليتك وموقعها ومتطلباتها.",
     howSem: "كيف نعمل", step1: "تشاركنا طلبك", step1d: "نوع الفعالية والتاريخ والموقع وعدد الضيوف والمتطلبات.",
     step2: "نختار شركاء محليين", step2d: "مزوّدون سعوديون مناسبون ومتاحون في تاريخك.",
@@ -64,7 +64,7 @@ const UI = {
     scope: "القدرات", services2: "الخدمات", typical: "الاستخدام المعتاد", explore: "اطلب الخيارات",
     midTitle: "هل لديك تاريخ وموقع؟", midText: "أرسل الأساسيات الآن — وسنطلب أي تفاصيل أخرى نحتاجها.",
     flowLabel: "كيف تُحدَّد المواصفات", enquiry: "تحقّق من التوفّر", enquiryLead: "كلما شاركت تفاصيل أكثر كانت الخيارات أدق. أرسل ما لديك — وسنطلب الباقي.",
-    prefer: "تفضّل واتساب؟ راسلنا مباشرة", idealLabel: "الاستخدامات", processLabel: "خطوات العمل", pricing: "التسعير",
+    prefer: "تفضّل البريد الإلكتروني؟ راسلنا مباشرة", idealLabel: "الاستخدامات", processLabel: "خطوات العمل", pricing: "التسعير",
     infoLabel: "قائمة عرض السعر", model: "نموذج عملنا", quality: "الجودة", useCases: "أمثلة", galleryNote: "إعدادات خدمة نموذجية — وليست صورًا لمشاريعنا.",
     riyadh: "الرياض", faq: "الأسئلة الشائعة", related: "خدمات ذات صلة", all: "جميع الخدمات",
     finalTitle: "جاهز للتحقق من الخيارات لفعاليتك؟", finalText: "يعتمد التوفّر والسعر على الخدمة والتاريخ والموقع والمزوّد. أرسل متطلباتك وسنعود إليك بخيارات مناسبة.",
@@ -143,7 +143,7 @@ export default function ServiceCategoryPage({ category: c, locale }: { category:
   const prefix = locale === "ar" ? "/ar" : "";
   const href = (p: string) => (p.startsWith("/") ? `${prefix}${p}` : p);
   const pageUrl = `${SITE}${prefix}/services/${c.slug}`;
-  const waLink = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(x.form.whatsappText)}`;
+  const waLink = `mailto:${CONTACT_EMAIL}?subject=Event%20enquiry&body=${encodeURIComponent(x.form.whatsappText)}`;
   const featuredSubs = x.subServices.items.filter((s) => s.image);
   const compactSubs = x.subServices.items.filter((s) => !s.image);
 
@@ -219,7 +219,7 @@ export default function ServiceCategoryPage({ category: c, locale }: { category:
             <p className="mt-5 max-w-2xl text-[16px] md:text-[18px] leading-relaxed text-white/85">{x.hero.subtitle}</p>
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
               <a href="#enquiry" className={BTN_PRIMARY}>{t.quote} <ArrowRight size={16} className="rtl:rotate-180" /></a>
-              <a href={waLink} target="_blank" rel="noopener noreferrer" className={BTN_GLASS}><MessageCircle size={16} /> {t.whatsapp}</a>
+              <a href={waLink} className={BTN_GLASS}><Mail size={16} /> {t.whatsapp}</a>
             </div>
             <p className="mt-5 flex items-center gap-2 text-[13px] text-white/65">
               <ShieldCheck size={15} className="shrink-0 text-[#C5A880]" /> {t.trust}
@@ -364,7 +364,7 @@ export default function ServiceCategoryPage({ category: c, locale }: { category:
               </div>
               <div className="flex flex-col sm:flex-row gap-3 shrink-0">
                 <a href="#enquiry" className={BTN_PRIMARY}>{t.discuss}</a>
-                <a href={waLink} target="_blank" rel="noopener noreferrer" className={BTN_GLASS}><MessageCircle size={16} /> {t.whatsapp}</a>
+                <a href={waLink} className={BTN_GLASS}><Mail size={16} /> {t.whatsapp}</a>
               </div>
             </div>
           </div>
@@ -502,8 +502,8 @@ export default function ServiceCategoryPage({ category: c, locale }: { category:
                   ))}
                 </ul>
               </div>
-              <a href={waLink} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border-b border-white/30 pb-1 text-[14px] font-semibold text-white hover:text-[#C5A880] hover:border-[#C5A880]">
-                <MessageCircle size={15} /> {t.prefer}
+              <a href={waLink} className="inline-flex items-center gap-2 border-b border-white/30 pb-1 text-[14px] font-semibold text-white hover:text-[#C5A880] hover:border-[#C5A880]">
+                <Mail size={15} /> {t.prefer}
               </a>
             </div>
             <div className="lg:col-span-7">
@@ -747,7 +747,7 @@ export default function ServiceCategoryPage({ category: c, locale }: { category:
             <p className="mt-4 text-[16px] leading-relaxed text-neutral-600">{t.finalText}</p>
             <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
               <a href="#enquiry" className={BTN_PRIMARY}>{t.quote}</a>
-              <a href={waLink} target="_blank" rel="noopener noreferrer" className={BTN_OUTLINE}><MessageCircle size={16} /> {t.whatsapp}</a>
+              <a href={waLink} className={BTN_OUTLINE}><Mail size={16} /> {t.whatsapp}</a>
             </div>
           </div>
         </section>

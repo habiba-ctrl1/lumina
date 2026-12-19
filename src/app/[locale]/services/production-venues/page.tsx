@@ -7,7 +7,7 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import ServiceLeadForm from "@/components/ServiceLeadForm";
 import Image from "next/image";
 import Link from "next/link";
-import { Speaker, Camera, Utensils, PenTool, Lightbulb, Map, Zap, Star, ChevronRight, Phone, CheckCircle2 } from "lucide-react";
+import { Mail, Speaker, Camera, Utensils, PenTool, Lightbulb, Map, Zap, Star, ChevronRight, Phone, CheckCircle2 } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLocale } from "next-intl";
 
@@ -154,10 +154,10 @@ export default function ProductionVenuesPage() {
               {isAr ? "استفسر عن الخدمات" : "Inquire for Services"}
             </Link>
             <a
-              href="https://wa.me/966539388072" target="_blank" rel="noopener noreferrer"
+              href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry"
               className="inline-flex items-center justify-center gap-2 px-9 py-4 border border-neutral-200 text-neutral-700 font-semibold uppercase tracking-widest hover:border-[var(--primary)] hover:text-[var(--primary)] transition-all text-[13px] rounded-xl w-full sm:w-auto"
             >
-              <Phone size={15} /> {isAr ? "اطلب جولة في القاعة" : "Request a Venue Walkthrough"}
+              <Mail size={15} /> {isAr ? "اطلب جولة في القاعة" : "Request a Venue Walkthrough"}
             </a>
           </div>
         </div>
@@ -390,12 +390,10 @@ export default function ProductionVenuesPage() {
                   ))}
                 </ul>
                 <a
-                  href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20a%20quote%20for%20event%20production%20and%20venue%20services."
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%27d%20like%20a%20quote%20for%20event%20production%20and%20venue%20services."
                   className="inline-flex items-center gap-2 text-white/90 text-sm font-semibold border-b border-white/30 pb-1 hover:border-[#C5A880] hover:text-[#C5A880] transition-colors"
                 >
-                  <Phone size={15} /> {isAr ? "أو راسلنا عبر واتساب" : "Or message us on WhatsApp"}
+                  <Mail size={15} /> {isAr ? "أو راسلنا بالبريد الإلكتروني" : "Or email us"}
                 </a>
               </div>
               <ServiceLeadForm

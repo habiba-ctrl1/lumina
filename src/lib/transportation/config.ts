@@ -9,8 +9,7 @@
 
 export const TRANSPORT_BASE_PATH = "/transportation";
 
-/** SEM's WhatsApp number — same value already used across the site (contact route, blog CTA). */
-export const SEM_WHATSAPP_NUMBER = "966539388072";
+export const SEM_CONTACT_EMAIL = "infosaudieventmanagement@gmail.com";
 
 export type ServiceCategoryKey = "cross_border" | "vip_chauffeur" | "corporate_transportation";
 
@@ -141,7 +140,7 @@ export function getRouteEligibility(fromCountry: string, toCountry: string): Rou
   );
 }
 
-/* ── WhatsApp ────────────────────────────────────────────────────────────────
+/* ── Email link ────────────────────────────────────────────────────────────────
  * Prefilled message holds only non-sensitive journey facts. `reference` is
  * included only when a real lead reference exists — never invented. */
 export interface WhatsAppContext {
@@ -161,5 +160,5 @@ export function buildTransportWhatsAppUrl(ctx: WhatsAppContext = {}): string {
   if (ctx.date) parts.push(`Date: ${ctx.date}.`);
   if (ctx.vehicle) parts.push(`Preferred vehicle: ${ctx.vehicle}.`);
   if (ctx.reference) parts.push(`Reference: ${ctx.reference}.`);
-  return `https://wa.me/${SEM_WHATSAPP_NUMBER}?text=${encodeURIComponent(parts.join(" "))}`;
+  return `mailto:${SEM_CONTACT_EMAIL}?subject=Transport%20enquiry&body=${encodeURIComponent(parts.join(" "))}`;
 }

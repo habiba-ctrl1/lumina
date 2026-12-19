@@ -131,7 +131,6 @@ const jsonLd = {
           },
         ],
       },
-      "telephone": "+966539388072",
       "knowsAbout": [
         "Jeddah Convention & Exhibition Center",
         "King Abdullah Sports City",

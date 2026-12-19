@@ -381,7 +381,7 @@ export default function PartnerOnboardingForm() {
     if (step === 0) {
       if (!form.companyName.trim()) return "Please enter your company name.";
       if (!form.contactPerson.trim()) return "Please enter a contact person.";
-      if (!form.whatsapp.trim()) return "Please enter your WhatsApp number.";
+      if (!form.whatsapp.trim()) return "Please enter your phone number.";
       if (!form.city) return "Please select your main city.";
     }
     if (step === 1 && form.categories.length === 0)
@@ -445,7 +445,7 @@ export default function PartnerOnboardingForm() {
         <p className="text-[14px] text-neutral-500 max-w-md mx-auto mb-4">
           Thank you, {form.contactPerson.split(" ")[0] || "partner"}. Your partner
           application has been submitted successfully. Our team will review it and
-          confirm with you on WhatsApp shortly.
+          confirm with you shortly.
         </p>
         <div className="inline-flex items-center gap-2 px-4 py-2 bg-neutral-50 border border-neutral-200 rounded-xl">
           <Sparkles size={14} className="text-[var(--primary)]" />
@@ -554,7 +554,7 @@ export default function PartnerOnboardingForm() {
                       placeholder="e.g. Sales Manager"
                     />
                   </Field>
-                  <Field label="WhatsApp Number" required hint="We coordinate all projects via WhatsApp.">
+                  <Field label="Phone Number" required hint="So we can reach you about projects.">
                     <input
                       className={inputClass}
                       value={form.whatsapp}
@@ -696,7 +696,7 @@ export default function PartnerOnboardingForm() {
                 <div className="bg-neutral-50 border border-neutral-200/80 rounded-xl px-4 py-3">
                   <p className="text-[12px] text-neutral-500">
                     Everything on this page is <span className="font-semibold text-neutral-700">optional</span> —
-                    you can submit now and share files later on WhatsApp. Paste a{" "}
+                    you can submit now and share files later by email. Paste a{" "}
                     <span className="font-semibold text-neutral-700">Google Drive, Dropbox or WeTransfer link</span>,
                     or <span className="font-semibold text-neutral-700">upload the file directly</span> (max 25MB).
                   </p>

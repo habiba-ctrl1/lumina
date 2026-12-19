@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useLocale } from "next-intl";
-import { MessageCircle, FileText } from "lucide-react";
+import { Mail, MessageCircle, FileText } from "lucide-react";
 
 /**
  * Mobile-only sticky action bar for /services/* pages: Request a Quote + WhatsApp.
@@ -21,7 +21,7 @@ export default function ServiceMobileCTA() {
     if (form?.id) setQuoteHref(`#${form.id}`);
   }, []);
 
-  const wa = `https://wa.me/966539388072?text=${encodeURIComponent(isAr ? "مرحبًا، أرغب في الاستفسار عن خدمة لفعالية." : "Hi SEM, I'd like to ask about a service for my event.")}`;
+  const wa = `mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=${encodeURIComponent(isAr ? "مرحبًا، أرغب في الاستفسار عن خدمة لفعالية." : "Hi SEM, I'd like to ask about a service for my event.")}`;
 
   return (
     <>
@@ -38,11 +38,9 @@ export default function ServiceMobileCTA() {
           </a>
           <a
             href={wa}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex flex-1 items-center justify-center gap-2 h-12 rounded-xl bg-[#25D366] text-white hover:text-white text-[14px] font-semibold active:scale-[0.98] transition-transform"
+            className="flex flex-1 items-center justify-center gap-2 h-12 rounded-xl bg-[var(--primary)] text-white hover:text-white text-[14px] font-semibold active:scale-[0.98] transition-transform"
           >
-            <MessageCircle size={16} /> {isAr ? "واتساب" : "WhatsApp"}
+            <Mail size={16} /> {isAr ? "راسلنا" : "Email"}
           </a>
         </div>
       </div>

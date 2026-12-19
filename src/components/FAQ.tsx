@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Plus, Minus, MessageCircle } from "lucide-react";
+import { Mail, Plus, Minus, MessageCircle } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 const faqCategories = [
@@ -128,13 +128,11 @@ export default function FAQ({ showHeader = true }: { showHeader?: boolean }) {
             {t("conciergeDesc")}
           </p>
           <a 
-            href="https://wa.me/966539388072?text=Hi%20Saudi%20Event%20Management!%20I%20have%20a%20question%20about%20your%20services."
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-[#25D366] text-white px-6 py-3 rounded-xl text-[14px] font-medium hover:bg-[#20ba59] transition-all duration-200"
-            style={{ boxShadow: "0 2px 8px rgba(37,211,102,0.25)" }}
+            href="mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=Hi%20Saudi%20Event%20Management!%20I%20have%20a%20question%20about%20your%20services."
+            className="inline-flex items-center gap-2 bg-[var(--primary)] text-white px-6 py-3 rounded-xl text-[14px] font-medium hover:opacity-90 transition-all duration-200"
+            style={{ boxShadow: "0 2px 8px rgba(13,107,78,0.25)" }}
           >
-            <MessageCircle size={16} />
+            <Mail size={16} />
             {t("messageWhatsApp")}
           </a>
         </motion.div>

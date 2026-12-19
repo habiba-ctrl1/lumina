@@ -50,7 +50,7 @@ function buildClientEmailHtml(proposal: {
         <div style="border-top: 1px solid #eaeaea; padding-top: 24px;">
           <p style="color: #1a1a1a; font-size: 14px; margin: 0 0 4px 0;">With warm regards,</p>
           <p style="color: #B0862B; font-size: 15px; font-weight: 600; margin: 0 0 12px 0;">Saudi Event Management</p>
-          <p style="color: #888; font-size: 12px; margin: 0;"><a href="https://saudieventmanagement.com" style="color:#B0862B;text-decoration:none;">saudieventmanagement.com</a> &middot; WhatsApp +966 539 388 072</p>
+          <p style="color: #888; font-size: 12px; margin: 0;"><a href="https://saudieventmanagement.com" style="color:#B0862B;text-decoration:none;">saudieventmanagement.com</a> &middot; infosaudieventmanagement@gmail.com</p>
         </div>
       </div>
     </div>

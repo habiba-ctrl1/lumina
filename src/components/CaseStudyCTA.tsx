@@ -7,7 +7,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useLocale } from "next-intl";
-import { ArrowRight, ArrowUpRight, MessageCircle } from "lucide-react";
+import { Mail, ArrowRight, ArrowUpRight, MessageCircle } from "lucide-react";
 import { CASE_STUDIES, relatedCaseStudies } from "@/lib/case-studies";
 
 const LOCATION_HREFS: Record<string, string> = {
@@ -39,7 +39,7 @@ export default function CaseStudyCTA({ slug }: { slug: string }) {
         planning: cs ? `هل تخطط لفعالية مماثلة في ${csLocation}؟` : "هل تخطط لفعالية مماثلة؟",
         desc: "أخبرنا عن فعاليتك وسيتواصل مخططونا خلال يوم عمل واحد باقتراح مخصص.",
         consult: "احجز استشارة مجانية",
-        whatsapp: "تواصل عبر واتساب",
+        whatsapp: "تواصل عبر البريد",
         eventsIn: (l: string) => `فعاليات في ${l} ${arrow}`,
         fullPortfolio: `عرض كامل الأعمال ${arrow}`,
         contact: `تواصل مع مخططينا ${arrow}`,
@@ -51,7 +51,7 @@ export default function CaseStudyCTA({ slug }: { slug: string }) {
         planning: cs ? `Planning something similar in ${csLocation}?` : "Planning something similar?",
         desc: "Tell us about your event and our planners will respond within one business day with a tailored proposal.",
         consult: "Book a Free Consultation",
-        whatsapp: "WhatsApp Us",
+        whatsapp: "Email Us",
         eventsIn: (l: string) => `Events in ${l} ${arrow}`,
         fullPortfolio: `View full portfolio ${arrow}`,
         contact: `Contact our planners ${arrow}`,
@@ -124,13 +124,11 @@ export default function CaseStudyCTA({ slug }: { slug: string }) {
                 {t.consult} <ArrowRight size={15} className={isAr ? "rotate-180" : ""} />
               </Link>
               <a
-                href={`https://wa.me/966539388072?text=${waText}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#25D366] text-white font-semibold rounded-xl text-[14px] hover:bg-[#1fb855] transition-colors"
+                href={`mailto:infosaudieventmanagement@gmail.com?subject=Event%20enquiry&body=${waText}`}
+                className="inline-flex items-center gap-2 px-7 py-3.5 bg-[var(--primary)] text-white font-semibold rounded-xl text-[14px] hover:bg-[#1fb855] transition-colors"
                 aria-label={t.whatsapp}
               >
-                <MessageCircle size={16} fill="currentColor" /> {t.whatsapp}
+                <Mail size={16} /> {t.whatsapp}
               </a>
             </div>
             {/* Contextual internal links */}

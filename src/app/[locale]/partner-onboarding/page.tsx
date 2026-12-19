@@ -34,7 +34,7 @@ export default function PartnerOnboardingPage() {
           <p className="text-[15px] text-neutral-500 max-w-xl mx-auto leading-relaxed">
             Complete your partner profile below — it takes about 5 minutes. Only a few
             fields are required, and you can always share documents and photos later
-            on WhatsApp.
+            by email.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 mt-6">
